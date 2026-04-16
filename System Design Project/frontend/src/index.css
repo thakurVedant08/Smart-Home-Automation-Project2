@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #fefce8;
+  --color-primary-100: #fef9c3;
+  --color-primary-200: #fef08a;
+  --color-primary-300: #fde047;
+  --color-primary-400: #facc15;
+  --color-primary-500: #eab308;
+  --color-primary-600: #ca8a04;
+  --color-primary-700: #a16207;
+  --color-primary-800: #854d0e;
+  --color-primary-900: #713f12;
+
+  --color-brand-dark: #1e130c;
+  --color-brand-warm: #3d2b1f;
+  --color-brand-accent: #f59e0b;
+}
+
+@layer base {
+  :root {
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.08);
+  }
+
+  * {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply transition-all duration-300;
+  }
+
+  .font-serif-display {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+  }
+
+  body {
+    @apply bg-brand-dark text-white selection:bg-brand-accent/30;
+    background: radial-gradient(circle at 50% 50%, #2d1b0f 0%, #1a0f08 100%);
+  }
+}
+
+@layer components {
+  .glass-header {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-full py-2 px-8 flex items-center gap-8;
+  }
+
+  .cta-button {
+    @apply bg-brand-accent hover:bg-orange-500 text-brand-dark font-black py-4 px-10 rounded-full flex items-center gap-3 transition-all active:scale-95 shadow-xl shadow-brand-accent/20;
+  }
+
+  .v-line {
+    @apply w-px h-12 bg-white/20;
+  }
+}
+
+/* Animations */
+@keyframes slow-float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.animate-slow-float {
+  animation: slow-float 8s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full;
+}

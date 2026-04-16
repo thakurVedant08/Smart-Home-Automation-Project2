@@ -1,0 +1,86 @@
+[
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "triggerCondition": "Temperature > 25°C",
+    "actionCommand": "Turn on AC",
+    "status": "Active",
+    "_id": "1b089d14-0692-470d-8dea-51049b6399a4"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "triggerCondition": "Motion in Hallway at Night",
+    "actionCommand": "Turn on Hallway Lights",
+    "status": "Active",
+    "_id": "b981b5fb-bb3c-449f-89c6-20e0ef729efb"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "triggerCondition": "Nobody home for 1 hr",
+    "actionCommand": "Lock doors & turn off nodes",
+    "status": "Paused",
+    "_id": "90805fec-f75f-4e2c-9f74-1acc324f7fbf"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "triggerCondition": "Temperature > 25°C",
+    "actionCommand": "Turn on AC",
+    "status": "Active",
+    "_id": "5de3122a-b4a7-4142-9ae6-7fef859d6877"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "triggerCondition": "Motion in Hallway at Night",
+    "actionCommand": "Turn on Hallway Lights",
+    "status": "Active",
+    "_id": "0cae639d-8722-43b4-a4f9-23cf68115760"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "triggerCondition": "Nobody home for 1 hr",
+    "actionCommand": "Lock doors & turn off nodes",
+    "status": "Paused",
+    "_id": "b0635c0a-7754-4330-b996-93be296a90f4"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "triggerCondition": "Temperature > 25°C",
+    "actionCommand": "Turn on AC",
+    "status": "Active",
+    "_id": "84e88014-d6be-4a4a-beec-e1023f22acaf"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "triggerCondition": "Motion in Hallway at Night",
+    "actionCommand": "Turn on Hallway Lights",
+    "status": "Active",
+    "_id": "46e02c8c-a63d-40f2-bd73-682583f3270b"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "triggerCondition": "Nobody home for 1 hr",
+    "actionCommand": "Lock doors & turn off nodes",
+    "status": "Paused",
+    "_id": "a3069b28-a213-4e67-967b-54ae4a08f519"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "triggerCondition": "Temperature > 25°C",
+    "actionCommand": "Turn on AC",
+    "status": "Active",
+    "_id": "e3831309-3f02-4485-9681-41a8c7703ace"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "triggerCondition": "Motion in Hallway at Night",
+    "actionCommand": "Turn on Hallway Lights",
+    "status": "Active",
+    "_id": "1cafa633-3cd9-4299-9b44-2239618fdbfb"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "triggerCondition": "Nobody home for 1 hr",
+    "actionCommand": "Lock doors & turn off nodes",
+    "status": "Paused",
+    "_id": "30556ef7-66cc-49eb-b3a8-8e049c7593b3"
+  }
+]

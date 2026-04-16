@@ -1,0 +1,28 @@
+# Mosquitto Broker Configuration
+
+## Local Setup (Windows)
+1. Download from https://mosquitto.org/download/
+2. Install as a service.
+3. Edit `mosquitto.conf`:
+   ```
+   listener 1883
+   allow_anonymous true
+   
+   # Enable WebSockets for Frontend
+   listener 8083
+   protocol websockets
+   ```
+4. Restart service: `net stop mosquitto` -> `net start mosquitto`
+
+---
+
+## Cloud Setup (Recommended for Demo)
+- **EMQX Cloud**: Free tier available at https://www.emqx.com/en/cloud
+- **HiveMQ Cloud**: Free cluster at https://www.hivemq.com/hivemq-cloud/
+- **Broker Public (Insecure)**: `broker.emqx.io` (Port 1883 for MQTT, Port 8083 for WS)
+
+---
+
+## MQTT Topics for this System:
+- `home/device/control`: JSON `{"device": "light", "status": "ON"}`
+- `home/device/status`: JSON `{"device": "light", "status": "ON"}`

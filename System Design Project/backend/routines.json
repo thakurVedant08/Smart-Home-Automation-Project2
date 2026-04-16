@@ -1,0 +1,154 @@
+[
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Good Morning",
+    "time": "07:00 AM",
+    "actionCommand": "morning",
+    "isActive": true,
+    "color": "bg-orange-100 text-orange-600",
+    "_id": "a3dff06c-8618-4bac-a283-e9f371af6f1b"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Leave Home",
+    "time": "08:30 AM",
+    "actionCommand": "leave",
+    "isActive": false,
+    "color": "bg-blue-100 text-blue-600",
+    "_id": "6d8de228-a7a7-4439-bb63-bfafe3998d30"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Evening Relax",
+    "time": "06:00 PM",
+    "actionCommand": "evening",
+    "isActive": true,
+    "color": "bg-indigo-100 text-indigo-600",
+    "_id": "6fdfaede-174e-4c9f-927b-ce220d99b657"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Good Night",
+    "time": "11:00 PM",
+    "actionCommand": "night",
+    "isActive": true,
+    "color": "bg-slate-100 text-slate-600",
+    "_id": "3232531c-b009-47f3-82f3-fc103a303b24"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Good Morning",
+    "time": "07:00 AM",
+    "actionCommand": "morning",
+    "isActive": true,
+    "color": "bg-orange-100 text-orange-600",
+    "_id": "1632bd12-d3ae-4491-ad1c-84bd498d8e62"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Leave Home",
+    "time": "08:30 AM",
+    "actionCommand": "leave",
+    "isActive": false,
+    "color": "bg-blue-100 text-blue-600",
+    "_id": "37d83f4f-14dd-4f9b-a776-798c33a8913e"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Evening Relax",
+    "time": "06:00 PM",
+    "actionCommand": "evening",
+    "isActive": true,
+    "color": "bg-indigo-100 text-indigo-600",
+    "_id": "3d557ae7-1884-4ea8-89b2-56bf05cd70b9"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Good Night",
+    "time": "11:00 PM",
+    "actionCommand": "night",
+    "isActive": true,
+    "color": "bg-slate-100 text-slate-600",
+    "_id": "64251a02-cf9e-43c4-85e9-85297c1712b8"
+  },
+  {
+    "name": "tea",
+    "time": "09:00 AM",
+    "actionCommand": "user_defined_action",
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "_id": "41464eb2-07ab-48d0-8e39-1d5b39e58cc9",
+    "isActive": false
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Good Morning",
+    "time": "07:00 AM",
+    "actionCommand": "morning",
+    "isActive": true,
+    "color": "bg-orange-100 text-orange-600",
+    "_id": "0a3b39a7-74ff-4680-a803-ae42047ab2c4"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Leave Home",
+    "time": "08:30 AM",
+    "actionCommand": "leave",
+    "isActive": false,
+    "color": "bg-blue-100 text-blue-600",
+    "_id": "bc293324-e612-4bad-9483-fa53b3669a5c"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Evening Relax",
+    "time": "06:00 PM",
+    "actionCommand": "evening",
+    "isActive": true,
+    "color": "bg-indigo-100 text-indigo-600",
+    "_id": "e2b384fb-cf01-406b-8019-07727de34e80"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Good Night",
+    "time": "11:00 PM",
+    "actionCommand": "night",
+    "isActive": true,
+    "color": "bg-slate-100 text-slate-600",
+    "_id": "cf85a965-a99a-4874-a963-539abbbe9fb4"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Good Morning",
+    "time": "07:00 AM",
+    "actionCommand": "morning",
+    "isActive": true,
+    "color": "bg-orange-100 text-orange-600",
+    "_id": "eb80df5f-a8da-40ec-b9cb-4d25a30d1050"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Leave Home",
+    "time": "08:30 AM",
+    "actionCommand": "leave",
+    "isActive": false,
+    "color": "bg-blue-100 text-blue-600",
+    "_id": "f0ba80ad-9cb3-4abf-ab09-5ff44419f4f1"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Evening Relax",
+    "time": "06:00 PM",
+    "actionCommand": "evening",
+    "isActive": true,
+    "color": "bg-indigo-100 text-indigo-600",
+    "_id": "662bf6d1-e0e8-4f1f-abff-fba7976c4dd7"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Good Night",
+    "time": "11:00 PM",
+    "actionCommand": "night",
+    "isActive": true,
+    "color": "bg-slate-100 text-slate-600",
+    "_id": "21eed0d3-684f-4106-ba4d-077717f6c3cc"
+  }
+]

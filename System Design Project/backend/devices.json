@@ -1,0 +1,146 @@
+[
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Living Room TV",
+    "type": "tv",
+    "status": "ON",
+    "room": "Living",
+    "powerRating": 25,
+    "_id": "5603396f-a1c3-4bd1-a3c5-296c9abf3e34"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "AC Unit",
+    "type": "ac",
+    "status": "OFF",
+    "room": "Bedroom",
+    "powerRating": 1200,
+    "_id": "cd18d9bb-b086-49ff-bd55-7780296e8ca7"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "Main Lights",
+    "type": "light",
+    "status": "ON",
+    "room": "Kitchen",
+    "powerRating": 15,
+    "_id": "2ad70505-dd71-4819-9d46-2c51c56e4a70"
+  },
+  {
+    "userId": "5b999d88-841b-4b35-b824-482949228977",
+    "name": "WiFi Router",
+    "type": "wifi",
+    "status": "ON",
+    "room": "Entrance",
+    "powerRating": 5,
+    "_id": "53d8daf6-aac7-4f00-a5a2-1d3bb6046d68"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Living Room TV",
+    "type": "tv",
+    "status": "ON",
+    "room": "Living",
+    "powerRating": 25,
+    "_id": "0b41cc45-f5b7-4b84-8c91-2ac4862c7f1c"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "AC Unit",
+    "type": "ac",
+    "status": "OFF",
+    "room": "Bedroom",
+    "powerRating": 1200,
+    "_id": "9b93dbc3-0922-47fa-a79a-159624b46106"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "Main Lights",
+    "type": "light",
+    "status": "ON",
+    "room": "Kitchen",
+    "powerRating": 15,
+    "_id": "326a08f2-4307-4bb3-8f01-04939184346d"
+  },
+  {
+    "userId": "aa71a7a8-a02b-483a-8970-0e9fc4ac7f93",
+    "name": "WiFi Router",
+    "type": "wifi",
+    "status": "ON",
+    "room": "Entrance",
+    "powerRating": 5,
+    "_id": "a665ab26-15d3-4fe9-84b0-a580aa5d2acc"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Living Room TV",
+    "type": "tv",
+    "status": "ON",
+    "room": "Living",
+    "powerRating": 25,
+    "_id": "55061878-08ab-4edb-9c1b-07c4b982c79c"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "AC Unit",
+    "type": "ac",
+    "status": "OFF",
+    "room": "Bedroom",
+    "powerRating": 1200,
+    "_id": "59371af6-649d-4e53-b5da-0c74d608ff51"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "Main Lights",
+    "type": "light",
+    "status": "ON",
+    "room": "Kitchen",
+    "powerRating": 15,
+    "_id": "222f976c-b701-4124-ba22-119910afb40f"
+  },
+  {
+    "userId": "d5fbfecf-f6c2-43c2-b4be-ac0e0fa4311f",
+    "name": "WiFi Router",
+    "type": "wifi",
+    "status": "ON",
+    "room": "Entrance",
+    "powerRating": 5,
+    "_id": "87ce278b-c3c7-46a6-8de9-d1443af6e728"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Living Room TV",
+    "type": "tv",
+    "status": "ON",
+    "room": "Living",
+    "powerRating": 25,
+    "_id": "8088f33f-fbf4-4620-8462-bf46967e5943"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "AC Unit",
+    "type": "ac",
+    "status": "OFF",
+    "room": "Bedroom",
+    "powerRating": 1200,
+    "_id": "88634cb9-0bcf-46a0-b5f2-1fa925c47779"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "Main Lights",
+    "type": "light",
+    "status": "ON",
+    "room": "Kitchen",
+    "powerRating": 15,
+    "_id": "2f45c3d8-9050-4625-9b6b-57b2fd2a30e2"
+  },
+  {
+    "userId": "e532a2a5-2af4-4c3a-b587-3d89bea485ce",
+    "name": "WiFi Router",
+    "type": "wifi",
+    "status": "ON",
+    "room": "Entrance",
+    "powerRating": 5,
+    "_id": "fda786d7-8104-4891-b93d-a36d0a163c5b"
+  }
+]
